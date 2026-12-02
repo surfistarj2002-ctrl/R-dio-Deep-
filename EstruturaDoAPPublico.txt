@@ -1,0 +1,69 @@
+Rádio Deep — Estrutura do Aplicativo
+ 
+📱 TELA PRINCIPAL — Ouvinte
+ 
+Cabeçalho:
+ 
+RÁDIO DEEP
+Notícias Pelo Mundo
+ 
+Blocos de navegação:
+ 
+- 🇧🇷 Brasil — Sudeste
+​
+- 🇧🇷 Brasil — Sul
+​
+- 🇧🇷 Brasil — Centro‑Oeste
+​
+- 🇧🇷 Brasil — Nordeste
+​
+- 🇧🇷 Brasil — Norte
+​
+- 🌎 Américas
+​
+- 🌍🌏 Mundo
+​
+- 🔭 Astronomia — Dr. Alberto
+​
+- 🌤️ Clima & Viralizou — Júlia
+​
+- ⚽ Esportes
+​
+- 📊 Panorama Financeiro — Davi Carneiro
+ 
+Sininho de notificações:
+ 
+🔔 Verde aceso → recebe 1 notificação por dia nas atualizações
+🔔 Vermelho apagado → notificações desativadas
+ 
+Navegação: Rolagem suave, estilo seletor de TV antiga. 4 botões visíveis por tela, rola para ver mais.
+ 
+ 
+ 
+🔒 TELA DO CRIADOR — Área Exclusiva
+ 
+Acesso: Digitar senha → [DEFINA_SUA_SENHA_AQUI]
+
+
+
+O que tem dentro:
+ 
+- 🎙️ Upload de voz: Enviar amostra de áudio para clonagem (Speechma) — fica salvo permanentemente
+​
+- 🔊 Configurar vozes: 4 vozes padrão + botão "+" para adicionar mais
+​
+- 📄 Atualizar roteiro: Substituir o arquivo do dia com o novo conteúdo
+​
+- ⏰ Horários de atualização: 8h00 / 13h00 / 18h00
+ 
+ 
+ 
+⚙️ REGRAS DE FUNCIONAMENTO
+ 
+- O app lê o arquivo de roteiro da pasta  versao_roteiro_mp3 
+​
+- Marina, Pedro, Dr. Alberto e Júlia → Edge TTS
+​
+- Davi Carneiro → Speechma (voz clonada, aviso no roteiro indica a troca)
+​
+- Atualização diária automática
